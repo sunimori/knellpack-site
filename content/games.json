@@ -1,0 +1,91 @@
+{
+  "knellpack": {
+    "name": "Knellpack",
+    "origin": "https://knellpack.sunimori.com",
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "sourceProject": "GuardRogueGame1",
+    "bundleId": "com.sunimori.knellpack",
+    "productId": "com.sunimori.knellpack.full",
+    "accent": "#ddbb75",
+    "copy": {
+      "de": {
+        "name": "Knellpack",
+        "genre": "Rucksackbau · automatische Kämpfe",
+        "summary": "Sechs Spalten. Sechs Schläge. Ordne Waffen und Schilde im Rhythmus einer Glocke an und sieh zu, wie dein Plan der Nacht begegnet.",
+        "purchase": "Alle zwölf Nächte im Moor sind mit jedem Charakter und jeder Kerzen-Schwierigkeit kostenlos. Ein Kauf öffnet die weiteren Regionen, die du im Spiel nach und nach freischaltest. Keine Werbung und keine käuflichen Stärkevorteile."
+      },
+      "en": {
+        "name": "Knellpack",
+        "genre": "Backpack building · automatic battles",
+        "summary": "Six columns. Six beats. Pack weapons and shields into the rhythm of a bell, then watch your plan meet the night.",
+        "purchase": "All twelve nights of the Moor are free, with every character and candle difficulty. One purchase opens the other regions as you unlock them through play. No ads or paid power boosts."
+      },
+      "es": {
+        "name": "Knellpack",
+        "genre": "Construcción de mochila · combates automáticos",
+        "summary": "Seis columnas. Seis pulsos. Coloca armas y escudos al ritmo de una campana y observa cómo tu plan se enfrenta a la noche.",
+        "purchase": "Las doce noches del Páramo son gratis, con todos los personajes y dificultades de vela. Una compra permite acceder a las demás regiones a medida que las desbloqueas jugando. Sin anuncios ni mejoras de poder de pago."
+      },
+      "fr": {
+        "name": "Knellpack",
+        "genre": "Construction de sac · combats automatiques",
+        "summary": "Six colonnes. Six temps. Placez armes et boucliers au rythme d’une cloche, puis regardez votre plan affronter la nuit.",
+        "purchase": "Les douze nuits de la Lande sont gratuites, avec tous les personnages et niveaux de difficulté des bougies. Un achat ouvre les autres régions, à débloquer au fil du jeu. Sans publicité ni bonus de puissance payants."
+      },
+      "it": {
+        "name": "Knellpack",
+        "genre": "Costruzione dello zaino · battaglie automatiche",
+        "summary": "Sei colonne. Sei battiti. Disponi armi e scudi al ritmo di una campana e guarda il tuo piano affrontare la notte.",
+        "purchase": "Le dodici notti della Brughiera sono gratuite, con ogni personaggio e difficoltà delle candele. Un acquisto apre le altre regioni, che sbloccherai progredendo nel gioco. Niente pubblicità o potenziamenti a pagamento."
+      },
+      "ja": {
+        "name": "Knellpack",
+        "genre": "バックパック構築 · 自動バトル",
+        "summary": "六つの列、六つの拍。鐘のリズムに合わせて武器と盾を詰め込み、夜に挑む作戦を見届けよう。",
+        "purchase": "荒原の十二夜は、すべてのキャラクターと燭火難易度で無料。一度の購入で、プレイを進めて解放する他の地域も遊べます。広告や能力強化の販売はありません。"
+      },
+      "ko": {
+        "name": "Knellpack",
+        "genre": "배낭 구성 · 자동 전투",
+        "summary": "여섯 칸의 열, 여섯 번의 박자. 종의 리듬에 맞춰 무기와 방패를 배치하고, 당신의 계획이 밤을 맞이하는 모습을 지켜보세요.",
+        "purchase": "황야의 열두 밤은 모든 캐릭터와 촛불 난이도로 무료로 즐길 수 있습니다. 한 번 구매하면 플레이하며 순서대로 해금하는 다른 지역도 이용할 수 있습니다. 광고나 능력치 판매는 없습니다."
+      },
+      "pt-BR": {
+        "name": "Knellpack",
+        "genre": "Montagem de mochila · batalhas automáticas",
+        "summary": "Seis colunas. Seis tempos. Organize armas e escudos no ritmo de um sino e veja seu plano enfrentar a noite.",
+        "purchase": "As doze noites do Charnecal são grátis, com todos os personagens e dificuldades de vela. Uma compra abre as demais regiões, que você desbloqueia ao jogar. Sem anúncios ou bônus de poder pagos."
+      },
+      "ru": {
+        "name": "Knellpack",
+        "genre": "Сборка рюкзака · автоматические бои",
+        "summary": "Шесть столбцов. Шесть тактов. Разложите оружие и щиты в ритме колокола и посмотрите, как ваш план встретит ночь.",
+        "purchase": "Все двенадцать ночей Пустоши бесплатны для любого персонажа и уровня сложности свечей. Одна покупка открывает доступ к остальным регионам по мере их разблокировки в игре. Без рекламы и платного усиления."
+      },
+      "zh-Hans": {
+        "name": "钟鸣行囊",
+        "genre": "背包构筑 · 自动对决",
+        "summary": "六列行囊，就是钟的六拍。将武器与盾牌摆进钟声的节奏，准备好后，看你的计划迎上长夜。",
+        "purchase": "荒原全部十二夜免费，任何角色与烛火难度都能玩。一次购买解锁其他地域，仍需通过游玩依次解锁前进。没有广告，不卖数值。"
+      },
+      "zh-Hant": {
+        "name": "鐘鳴行囊",
+        "genre": "背包構築 · 自動對決",
+        "summary": "六列行囊，就是鐘的六拍。將武器與盾牌擺進鐘聲的節奏，準備好後，看你的計畫迎上長夜。",
+        "purchase": "荒原全部十二夜免費，任何角色與燭火難度都能玩。一次購買開放其他地域，仍須透過遊玩依次解鎖前進。沒有廣告，不販售數值加成。"
+      }
+    }
+  }
+}

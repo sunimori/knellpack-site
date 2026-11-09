@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://knellpack.sunimori.com/sitemap.xml
