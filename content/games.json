@@ -24,68 +24,445 @@
         "name": "Knellpack",
         "genre": "Rucksackbau · automatische Kämpfe",
         "summary": "Sechs Spalten. Sechs Schläge. Ordne Waffen und Schilde im Rhythmus einer Glocke an und sieh zu, wie dein Plan der Nacht begegnet.",
-        "purchase": "Alle zwölf Nächte im Moor sind mit jedem Charakter und jeder Kerzen-Schwierigkeit kostenlos. Ein Kauf öffnet die weiteren Regionen, die du im Spiel nach und nach freischaltest. Keine Werbung und keine käuflichen Stärkevorteile."
+        "purchase": "Alle zwölf Nächte im Moor sind kostenlos – mit jedem Charakter und jeder Kerzen-Schwierigkeit. Ein einmaliger, nicht verbrauchbarer In-App-Kauf öffnet den Weg zu 28 weiteren Regionen samt Prüfungen und regionalen Gegenständen; die Regionen werden weiterhin durch Siege nach und nach freigeschaltet. Keine Werbung, keine Abonnements und keine käuflichen Stärkevorteile. Käufe lassen sich in den Einstellungen wiederherstellen.",
+        "tagline": "Rhythmus trifft Inventar",
+        "intro": "Packe deine Ausrüstung, plane die Reihenfolge und läute die Glocke. In Knellpack entsprechen die sechs Spalten deines Rucksacks sechs Taktschlägen: Gegenstände werden aktiv, wenn die Glocke ihre Spalte erreicht.",
+        "features": [
+          {
+            "title": "Sechs Spalten, sechs Schläge",
+            "text": "Jede Spalte deines Rucksacks ist ein Glockenschlag. Gegenstände werden aktiv, wenn die Glocke ihre Spalte erreicht – die Anordnung entscheidet."
+          },
+          {
+            "title": "Automatische Duelle",
+            "text": "Stelle deine Ausrüstung zusammen und sieh dem Duell zu. Lies den Rhythmus des Gegners und passe den Rucksack für die nächste Nacht an."
+          },
+          {
+            "title": "Wer trägt die Glocke",
+            "text": "Wähle einen Charakter und eine Kerzen-Schwierigkeit, bevor du aufbrichst. Talente, Lager und Kodex wachsen zwischen den Läufen mit."
+          },
+          {
+            "title": "Ein langer Weg durch Regionen",
+            "text": "Hinter dem Moor warten 28 weitere Regionen mit Prüfungen und regionalen Gegenständen. Sie werden durch Siege nach und nach freigeschaltet."
+          }
+        ],
+        "facts": [
+          "Moor kostenlos: 12 Nächte",
+          "Keine Werbung, kein Abo",
+          "Kein Spielkonto nötig",
+          "11 Sprachen"
+        ],
+        "shotCaptions": [
+          "Gegenstände in sechs Taktspalten packen",
+          "Das Duell läuft im Takt der Glocke",
+          "Wähle, wer die Glocke trägt",
+          "Trage die Glocke durch zwölf Nächte"
+        ]
       },
       "en": {
         "name": "Knellpack",
         "genre": "Backpack building · automatic battles",
         "summary": "Six columns. Six beats. Pack weapons and shields into the rhythm of a bell, then watch your plan meet the night.",
-        "purchase": "All twelve nights of the Moor are free, with every character and candle difficulty. One purchase opens the other regions as you unlock them through play. No ads or paid power boosts."
+        "purchase": "All twelve nights of the Moor are free to play, with every character and candle difficulty. One non-consumable in-app purchase opens access to 28 more regions, their trials and their local goods; regions still open one by one as you win. No ads, no subscriptions and no paid power boosts. Restore purchases is available in Settings.",
+        "tagline": "Pack. Plan. Ring the bell.",
+        "intro": "Pack your equipment, plan its order, and ring the bell. In Knellpack, the six columns of your pack are six beats: items act when the bell reaches their column.",
+        "features": [
+          {
+            "title": "Six columns, six beats",
+            "text": "Every column of your pack is a beat of the bell. Items act when the bell reaches their column, so where you put things matters."
+          },
+          {
+            "title": "Automatic duels",
+            "text": "Build combinations, then let the duel play out on its own. Read the enemy's rhythm and adjust your pack for the next night."
+          },
+          {
+            "title": "Choose who carries the bell",
+            "text": "Pick a character and a candle difficulty before you set out. Talents, the storehouse and the codex grow with you between runs."
+          },
+          {
+            "title": "A long road of regions",
+            "text": "Past the Moor lie 28 more regions, each with its own trials and local goods. They open one by one as you win your way along the road."
+          }
+        ],
+        "facts": [
+          "The Moor is free: 12 nights",
+          "No ads or subscriptions",
+          "No account needed",
+          "11 languages"
+        ],
+        "shotCaptions": [
+          "Pack items into six beat columns",
+          "Watch the duel play out on the beat",
+          "Choose who carries the bell",
+          "Carry the bell through twelve nights"
+        ]
       },
       "es": {
         "name": "Knellpack",
         "genre": "Construcción de mochila · combates automáticos",
         "summary": "Seis columnas. Seis pulsos. Coloca armas y escudos al ritmo de una campana y observa cómo tu plan se enfrenta a la noche.",
-        "purchase": "Las doce noches del Páramo son gratis, con todos los personajes y dificultades de vela. Una compra permite acceder a las demás regiones a medida que las desbloqueas jugando. Sin anuncios ni mejoras de poder de pago."
+        "purchase": "Las doce noches del páramo son gratis, con todos los personajes y dificultades de vela. Una compra integrada no consumible da acceso a otras 28 regiones, sus pruebas y sus mercancías locales; las regiones se siguen abriendo una a una al vencer en la anterior. Sin anuncios, sin suscripciones y sin mejoras de poder de pago. Puedes restaurar tus compras en Ajustes.",
+        "tagline": "Ordena, planea y toca",
+        "intro": "Prepara tu equipo, decide su orden y toca la campana. En Knellpack, las seis columnas de la mochila son seis pulsos: los objetos actúan cuando la campana llega a su columna.",
+        "features": [
+          {
+            "title": "Seis columnas, seis pulsos",
+            "text": "Cada columna de la mochila es un pulso de la campana. Los objetos actúan cuando la campana llega a su columna, así que el orden importa."
+          },
+          {
+            "title": "Duelos automáticos",
+            "text": "Crea combinaciones y deja que el duelo se resuelva solo. Lee el ritmo del enemigo y ajusta la mochila para la siguiente noche."
+          },
+          {
+            "title": "¿Quién lleva la campana?",
+            "text": "Elige personaje y dificultad de vela antes de partir. Los talentos, el almacén y el códice crecen contigo entre partidas."
+          },
+          {
+            "title": "Un largo camino de regiones",
+            "text": "Tras el páramo esperan otras 28 regiones, con sus pruebas y sus mercancías locales. Se abren una a una al vencer en la anterior."
+          }
+        ],
+        "facts": [
+          "Páramo gratis: 12 noches",
+          "Sin anuncios ni suscripciones",
+          "Sin cuenta de juego",
+          "11 idiomas"
+        ],
+        "shotCaptions": [
+          "Coloca objetos en seis columnas de pulso",
+          "El duelo avanza al ritmo de la campana",
+          "Elige quién lleva la campana",
+          "Lleva la campana durante doce noches"
+        ]
       },
       "fr": {
         "name": "Knellpack",
         "genre": "Construction de sac · combats automatiques",
         "summary": "Six colonnes. Six temps. Placez armes et boucliers au rythme d’une cloche, puis regardez votre plan affronter la nuit.",
-        "purchase": "Les douze nuits de la Lande sont gratuites, avec tous les personnages et niveaux de difficulté des bougies. Un achat ouvre les autres régions, à débloquer au fil du jeu. Sans publicité ni bonus de puissance payants."
+        "purchase": "Les douze nuits de la lande sont gratuites, avec tous les personnages et niveaux de difficulté des bougies. Un achat intégré non consommable donne accès à 28 régions supplémentaires, à leurs épreuves et à leurs marchandises locales ; les régions continuent de s'ouvrir une à une au fil de vos victoires. Sans publicité, sans abonnement et sans bonus de puissance payants. Vous pouvez restaurer vos achats dans les réglages.",
+        "tagline": "Préparez le sac, sonnez",
+        "intro": "Préparez votre équipement, choisissez son ordre et sonnez la cloche. Dans Knellpack, les six colonnes du sac correspondent à six temps : les objets agissent lorsque la cloche atteint leur colonne.",
+        "features": [
+          {
+            "title": "Six colonnes, six temps",
+            "text": "Chaque colonne du sac est un temps de la cloche. Les objets agissent lorsque la cloche atteint leur colonne : leur place compte."
+          },
+          {
+            "title": "Duels automatiques",
+            "text": "Créez des combinaisons, puis laissez le duel se dérouler. Observez le rythme de l'ennemi et ajustez votre sac pour la nuit suivante."
+          },
+          {
+            "title": "Qui porte la cloche",
+            "text": "Choisissez un personnage et un niveau de difficulté des bougies avant de partir. Talents, réserve et codex progressent d'une partie à l'autre."
+          },
+          {
+            "title": "Une longue route de régions",
+            "text": "Au-delà de la lande, 28 régions supplémentaires vous attendent, avec leurs épreuves et leurs marchandises locales. Elles s'ouvrent une à une au fil de vos victoires."
+          }
+        ],
+        "facts": [
+          "Lande gratuite : 12 nuits",
+          "Sans pub ni abonnement",
+          "Aucun compte requis",
+          "11 langues"
+        ],
+        "shotCaptions": [
+          "Rangez vos objets sur six temps",
+          "Le duel se joue au rythme de la cloche",
+          "Choisissez qui porte la cloche",
+          "Portez la cloche pendant douze nuits"
+        ]
       },
       "it": {
         "name": "Knellpack",
         "genre": "Costruzione dello zaino · battaglie automatiche",
         "summary": "Sei colonne. Sei battiti. Disponi armi e scudi al ritmo di una campana e guarda il tuo piano affrontare la notte.",
-        "purchase": "Le dodici notti della Brughiera sono gratuite, con ogni personaggio e difficoltà delle candele. Un acquisto apre le altre regioni, che sbloccherai progredendo nel gioco. Niente pubblicità o potenziamenti a pagamento."
+        "purchase": "Le dodici notti della brughiera sono gratuite, con ogni personaggio e difficoltà delle candele. Un acquisto in-app non consumabile dà accesso ad altre 28 regioni, alle loro prove e alle loro merci locali; le regioni continuano ad aprirsi una alla volta con le tue vittorie. Niente pubblicità, abbonamenti o potenziamenti a pagamento. Puoi ripristinare gli acquisti dalle impostazioni.",
+        "tagline": "Prepara lo zaino e suona",
+        "intro": "Prepara l'equipaggiamento, scegli il suo ordine e suona la campana. In Knellpack, le sei colonne dello zaino sono sei battiti: gli oggetti si attivano quando la campana raggiunge la loro colonna.",
+        "features": [
+          {
+            "title": "Sei colonne, sei battiti",
+            "text": "Ogni colonna dello zaino è un battito della campana. Gli oggetti si attivano quando la campana raggiunge la loro colonna: la posizione conta."
+          },
+          {
+            "title": "Duelli automatici",
+            "text": "Crea combinazioni e lascia che il duello si svolga da solo. Osserva il ritmo del nemico e sistema lo zaino per la notte successiva."
+          },
+          {
+            "title": "Chi porta la campana",
+            "text": "Scegli un personaggio e una difficoltà delle candele prima di partire. Talenti, magazzino e codice crescono con te tra una partita e l'altra."
+          },
+          {
+            "title": "Una lunga strada di regioni",
+            "text": "Oltre la brughiera ci sono altre 28 regioni, con le loro prove e le loro merci locali. Si aprono una alla volta con le tue vittorie."
+          }
+        ],
+        "facts": [
+          "Brughiera gratis: 12 notti",
+          "Senza pubblicità né abbonamenti",
+          "Nessun account richiesto",
+          "11 lingue"
+        ],
+        "shotCaptions": [
+          "Disponi gli oggetti su sei battiti",
+          "Il duello segue il ritmo della campana",
+          "Scegli chi porta la campana",
+          "Porta la campana per dodici notti"
+        ]
       },
       "ja": {
         "name": "Knellpack",
         "genre": "バックパック構築 · 自動バトル",
         "summary": "六つの列、六つの拍。鐘のリズムに合わせて武器と盾を詰め込み、夜に挑む作戦を見届けよう。",
-        "purchase": "荒原の十二夜は、すべてのキャラクターと燭火難易度で無料。一度の購入で、プレイを進めて解放する他の地域も遊べます。広告や能力強化の販売はありません。"
+        "purchase": "荒野の十二夜は、すべてのキャラクターと燭火難易度で無料で遊べます。一度きりのアプリ内購入で、その先の28地域と、それぞれの試練やご当地品へのアクセスが開きます。購入後も、地域は前の地域をクリアするたびに順番に開きます。広告・サブスクリプション・能力強化の販売はありません。購入は設定から復元できます。",
+        "tagline": "荷物を組み、鐘のリズムで戦う",
+        "intro": "装備を詰め、順番を考え、鐘を鳴らしましょう。Knellpackでは、荷物の六つの列が六拍のリズムになり、鐘が届いた列の道具が動きます。",
+        "features": [
+          {
+            "title": "六つの列、六つの拍",
+            "text": "荷物の列はそれぞれ鐘の一拍。鐘が列に届くと、その列の道具が動きます。どこに置くかが勝負を分けます。"
+          },
+          {
+            "title": "自動で進む決闘",
+            "text": "装備の組み合わせを工夫したら、あとは決闘を見届けるだけ。敵のリズムを読み、次の夜に向けて荷物を組み直しましょう。"
+          },
+          {
+            "title": "誰が鐘を鳴らす",
+            "text": "出発前にキャラクターと燭火難易度を選びます。才能、倉庫、図鑑はランをまたいで育っていきます。"
+          },
+          {
+            "title": "地域をめぐる長い道",
+            "text": "荒野の先には28の地域と、それぞれの試練やご当地品が待っています。地域は前の地域をクリアするたびに順番に開きます。"
+          }
+        ],
+        "facts": [
+          "荒野の十二夜は無料",
+          "広告・サブスクなし",
+          "アカウント不要",
+          "11言語対応"
+        ],
+        "shotCaptions": [
+          "六拍の列に道具を詰める",
+          "鐘のリズムで決闘が進む",
+          "誰が鐘を鳴らすか選ぶ",
+          "鐘を運び、十二の夜を越える"
+        ]
       },
       "ko": {
         "name": "Knellpack",
         "genre": "배낭 구성 · 자동 전투",
         "summary": "여섯 칸의 열, 여섯 번의 박자. 종의 리듬에 맞춰 무기와 방패를 배치하고, 당신의 계획이 밤을 맞이하는 모습을 지켜보세요.",
-        "purchase": "황야의 열두 밤은 모든 캐릭터와 촛불 난이도로 무료로 즐길 수 있습니다. 한 번 구매하면 플레이하며 순서대로 해금하는 다른 지역도 이용할 수 있습니다. 광고나 능력치 판매는 없습니다."
+        "purchase": "황야의 열두 밤은 모든 캐릭터와 촛불 난이도로 무료로 플레이할 수 있습니다. 일회성 비소모성 앱 내 구매로 이후 28개 지역과 각 지역의 시련 및 특산품에 접근할 수 있으며, 구매 후에도 지역은 이전 지역을 클리어하면서 차례로 열립니다. 광고, 구독, 능력치 판매가 없습니다. 설정에서 구매를 복원할 수 있습니다.",
+        "tagline": "배낭을 꾸리고 종을 울리세요",
+        "intro": "장비를 챙기고 순서를 정한 뒤 종을 울리세요. Knellpack에서 배낭의 여섯 열은 여섯 박자이며, 종이 해당 열에 도달하면 그곳의 아이템이 작동합니다.",
+        "features": [
+          {
+            "title": "여섯 열, 여섯 박자",
+            "text": "배낭의 각 열은 종의 한 박자입니다. 종이 열에 도달하면 그곳의 아이템이 작동하므로 배치가 승부를 가릅니다."
+          },
+          {
+            "title": "자동으로 진행되는 결투",
+            "text": "장비 조합을 만들고 결투가 펼쳐지는 것을 지켜보세요. 적의 리듬을 읽고 다음 밤을 위해 배낭을 다시 꾸리세요."
+          },
+          {
+            "title": "누가 종을 울릴까",
+            "text": "출발 전에 캐릭터와 촛불 난이도를 고르세요. 재능, 창고, 도감은 플레이를 거듭할수록 함께 성장합니다."
+          },
+          {
+            "title": "지역을 잇는 긴 길",
+            "text": "황야 너머에는 28개 지역과 각 지역의 시련 및 특산품이 기다립니다. 지역은 이전 지역을 클리어하면서 차례로 열립니다."
+          }
+        ],
+        "facts": [
+          "황야 열두 밤 무료",
+          "광고·구독 없음",
+          "게임 계정 불필요",
+          "11개 언어"
+        ],
+        "shotCaptions": [
+          "여섯 박자 열에 아이템 배치",
+          "종의 리듬에 맞춰 진행되는 결투",
+          "누가 종을 울릴지 선택",
+          "종을 들고 열두 밤을 건너세요"
+        ]
       },
       "pt-BR": {
         "name": "Knellpack",
         "genre": "Montagem de mochila · batalhas automáticas",
         "summary": "Seis colunas. Seis tempos. Organize armas e escudos no ritmo de um sino e veja seu plano enfrentar a noite.",
-        "purchase": "As doze noites do Charnecal são grátis, com todos os personagens e dificuldades de vela. Uma compra abre as demais regiões, que você desbloqueia ao jogar. Sem anúncios ou bônus de poder pagos."
+        "purchase": "As doze noites da charneca são grátis, com todos os personagens e dificuldades de vela. Uma compra não consumível no app dá acesso a mais 28 regiões, suas provas e suas mercadorias locais; as regiões continuam abrindo uma a uma conforme você vence a anterior. Sem anúncios, assinaturas ou bônus de poder pagos. Você pode restaurar compras nas configurações.",
+        "tagline": "Arrume a mochila, toque o sino",
+        "intro": "Arrume o equipamento, planeje a ordem e toque o sino. Em Knellpack, as seis colunas da mochila são seis batidas: os itens agem quando o sino chega à sua coluna.",
+        "features": [
+          {
+            "title": "Seis colunas, seis batidas",
+            "text": "Cada coluna da mochila é uma batida do sino. Os itens agem quando o sino chega à sua coluna, então a posição faz diferença."
+          },
+          {
+            "title": "Duelos automáticos",
+            "text": "Monte combinações e deixe o duelo acontecer sozinho. Observe o ritmo do inimigo e ajuste a mochila para a próxima noite."
+          },
+          {
+            "title": "Quem leva o sino",
+            "text": "Escolha um personagem e uma dificuldade de vela antes de partir. Talentos, depósito e códice evoluem com você entre as partidas."
+          },
+          {
+            "title": "Um longo caminho de regiões",
+            "text": "Depois da charneca há mais 28 regiões, com suas provas e mercadorias locais. Elas abrem uma a uma conforme você vence a anterior."
+          }
+        ],
+        "facts": [
+          "Charneca grátis: 12 noites",
+          "Sem anúncios ou assinaturas",
+          "Sem conta de jogo",
+          "11 idiomas"
+        ],
+        "shotCaptions": [
+          "Arrume itens em seis colunas de batida",
+          "O duelo segue o ritmo do sino",
+          "Escolha quem leva o sino",
+          "Leve o sino por doze noites"
+        ]
       },
       "ru": {
         "name": "Knellpack",
         "genre": "Сборка рюкзака · автоматические бои",
         "summary": "Шесть столбцов. Шесть тактов. Разложите оружие и щиты в ритме колокола и посмотрите, как ваш план встретит ночь.",
-        "purchase": "Все двенадцать ночей Пустоши бесплатны для любого персонажа и уровня сложности свечей. Одна покупка открывает доступ к остальным регионам по мере их разблокировки в игре. Без рекламы и платного усиления."
+        "purchase": "Все двенадцать ночей в пустоши бесплатны для любого персонажа и уровня сложности свечей. Одна разовая встроенная покупка полной версии открывает доступ ещё к 28 краям, их испытаниям и местным товарам; края по-прежнему открываются по очереди после победы в предыдущем. Без рекламы, подписок и платного усиления. Покупку можно восстановить в настройках.",
+        "tagline": "Рюкзак и ритм колокола",
+        "intro": "Соберите снаряжение, продумайте его порядок и ударьте в колокол. В Knellpack шесть столбцов рюкзака — это шесть долей: предметы действуют, когда колокол доходит до их столбца.",
+        "features": [
+          {
+            "title": "Шесть столбцов, шесть долей",
+            "text": "Каждый столбец рюкзака — доля колокольного ритма. Предметы действуют, когда колокол доходит до их столбца, поэтому важно, что где лежит."
+          },
+          {
+            "title": "Автоматические поединки",
+            "text": "Собирайте сочетания, а бой пройдёт сам. Следите за ритмом врага и перекладывайте рюкзак к следующей ночи."
+          },
+          {
+            "title": "Кто понесёт колокол",
+            "text": "Перед выходом выберите персонажа и сложность свечей. Таланты, склад и кодекс растут вместе с вами от забега к забегу."
+          },
+          {
+            "title": "Долгий путь через края",
+            "text": "За пустошью ждут ещё 28 краёв с испытаниями и местными товарами. Они открываются по очереди после победы в предыдущем."
+          }
+        ],
+        "facts": [
+          "Пустошь бесплатно: 12 ночей",
+          "Без рекламы и подписок",
+          "Учётная запись не нужна",
+          "11 языков"
+        ],
+        "shotCaptions": [
+          "Раскладывайте предметы по шести долям",
+          "Поединок идёт в ритме колокола",
+          "Выберите, кто понесёт колокол",
+          "Пронесите колокол через двенадцать ночей"
+        ]
       },
       "zh-Hans": {
         "name": "钟鸣行囊",
         "genre": "背包构筑 · 自动对决",
         "summary": "六列行囊，就是钟的六拍。将武器与盾牌摆进钟声的节奏，准备好后，看你的计划迎上长夜。",
-        "purchase": "荒原全部十二夜免费，任何角色与烛火难度都能玩。一次购买解锁其他地域，仍需通过游玩依次解锁前进。没有广告，不卖数值。"
+        "purchase": "荒原的全部十二夜免费游玩，任何角色与烛火难度都能玩。一次非消耗型应用内购买，即可解除其余28个地域以及当地试炼、本地货的付费限制；购买后，地域仍需随着通关进度逐个开启。没有广告，没有订阅，不卖数值。可以在设置中恢复购买。",
+        "tagline": "六列行囊，六拍自动对决",
+        "intro": "摆好装备，安排顺序，敲响铜钟。在《钟鸣行囊》中，行囊的六列就是六拍：铜钟走到哪一列，那一列的物品便开始行动。",
+        "features": [
+          {
+            "title": "六列行囊，六拍节奏",
+            "text": "行囊的每一列都是钟的一拍。铜钟走到哪一列，那一列的物品便开始行动，摆放位置决定胜负。"
+          },
+          {
+            "title": "自动进行的对决",
+            "text": "搭配好装备组合，对决便自动展开。观察敌人的节奏，为下一夜重新整理行囊。"
+          },
+          {
+            "title": "谁来敲钟",
+            "text": "出发前选择角色与烛火难度。天赋、库房与图鉴会在一局又一局之间不断成长。"
+          },
+          {
+            "title": "漫长的夜路",
+            "text": "荒原之后还有28个地域，各有当地试炼与本地货。地域随着通关进度逐个开启。"
+          }
+        ],
+        "facts": [
+          "荒原十二夜免费",
+          "无广告、无订阅",
+          "无需游戏账号",
+          "支持11种语言"
+        ],
+        "shotCaptions": [
+          "把物品摆进六拍的六列",
+          "对决随钟声节奏自动进行",
+          "选择由谁来敲钟",
+          "带着铜钟走过十二夜"
+        ]
       },
       "zh-Hant": {
         "name": "鐘鳴行囊",
         "genre": "背包構築 · 自動對決",
         "summary": "六列行囊，就是鐘的六拍。將武器與盾牌擺進鐘聲的節奏，準備好後，看你的計畫迎上長夜。",
-        "purchase": "荒原全部十二夜免費，任何角色與燭火難度都能玩。一次購買開放其他地域，仍須透過遊玩依次解鎖前進。沒有廣告，不販售數值加成。"
+        "purchase": "荒原的全部十二夜免費遊玩，任何角色與燭火難度都能玩。一次非消耗型 App 內購買，即可解除其餘28個地域以及當地試煉、本地貨的付費限制；購買後，地域仍須隨著通關進度逐個開啟。沒有廣告，沒有訂閱，不販售數值加成。可以在設定中回復購買。",
+        "tagline": "六列行囊，六拍自動對決",
+        "intro": "擺好裝備，安排順序，敲響銅鐘。在《鐘鳴行囊》中，行囊的六列就是六拍：銅鐘走到哪一列，那一列的物品便開始行動。",
+        "features": [
+          {
+            "title": "六列行囊，六拍節奏",
+            "text": "行囊的每一列都是鐘的一拍。銅鐘走到哪一列，那一列的物品便開始行動，擺放位置決定勝負。"
+          },
+          {
+            "title": "自動進行的對決",
+            "text": "搭配好裝備組合，對決便自動展開。觀察敵人的節奏，為下一夜重新整理行囊。"
+          },
+          {
+            "title": "誰來敲鐘",
+            "text": "出發前選擇角色與燭火難度。天賦、庫房與圖鑑會在一局又一局之間不斷成長。"
+          },
+          {
+            "title": "漫長的夜路",
+            "text": "荒原之後還有28個地域，各有當地試煉與本地貨。地域隨著通關進度逐個開啟。"
+          }
+        ],
+        "facts": [
+          "荒原十二夜免費",
+          "無廣告、無訂閱",
+          "無需遊戲帳號",
+          "支援11種語言"
+        ],
+        "shotCaptions": [
+          "把物品擺進六拍的六列",
+          "對決隨鐘聲節奏自動進行",
+          "選擇由誰來敲鐘",
+          "帶著銅鐘走過十二夜"
+        ]
       }
-    }
+    },
+    "store": "https://apps.apple.com/app/id6819732965",
+    "bg": "#14120e",
+    "version": "20261203",
+    "shots": [
+      {
+        "file": "1.webp",
+        "w": 720,
+        "h": 1565
+      },
+      {
+        "file": "2.webp",
+        "w": 720,
+        "h": 1565
+      },
+      {
+        "file": "3.webp",
+        "w": 720,
+        "h": 1565
+      },
+      {
+        "file": "4.webp",
+        "w": 720,
+        "h": 1565
+      }
+    ]
   }
 }
